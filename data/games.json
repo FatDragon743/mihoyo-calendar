@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-12 08:02",
+ "generated": "2026-11-15 07:36",
  "games": [
   {
    "id": "genshin",
@@ -5072,7 +5072,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:35"
   },
   {
    "id": "starrail",
@@ -5379,7 +5379,7 @@
      "major": false,
      "start": "2026-11-11",
      "title": "此刻，将群星付之一笑",
-     "region": "二相乐园/点星船",
+     "region": "二相乐园/点星船、瞬息欢愉",
      "characters": ""
     },
     {
@@ -7989,7 +7989,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   },
   {
    "id": "zzz",
@@ -9524,7 +9524,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   },
   {
    "id": "planet",
@@ -9602,7 +9602,7 @@
     }
    ],
    "banners": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   }
  ]
 }

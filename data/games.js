@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-11-12 08:02",
+ "generated": "2026-11-15 07:36",
  "games": [
   {
    "id": "genshin",
@@ -5073,7 +5073,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:35"
   },
   {
    "id": "starrail",
@@ -5380,7 +5380,7 @@ const GAMES_DATA = {
      "major": false,
      "start": "2026-11-11",
      "title": "此刻，将群星付之一笑",
-     "region": "二相乐园/点星船",
+     "region": "二相乐园/点星船、瞬息欢愉",
      "characters": ""
     },
     {
@@ -7990,7 +7990,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   },
   {
    "id": "zzz",
@@ -9525,7 +9525,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   },
   {
    "id": "planet",
@@ -9603,7 +9603,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-11-12 08:02"
+   "generated": "2026-11-15 07:36"
   }
  ]
 };
