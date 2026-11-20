@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-11-15 07:36",
+ "generated": "2026-11-20 08:07",
  "games": [
   {
    "id": "genshin",
@@ -5053,14 +5053,22 @@ const GAMES_DATA = {
        "five": [
         "兹白"
        ],
-       "four": []
+       "four": [
+        "叶洛亚",
+        "爱诺",
+        "凝光"
+       ]
       },
       {
        "name": "呀吼吼博物志",
        "five": [
         "莉奈娅"
        ],
-       "four": []
+       "four": [
+        "叶洛亚",
+        "爱诺",
+        "凝光"
+       ]
       }
      ],
      "weapon": {
@@ -5068,12 +5076,18 @@ const GAMES_DATA = {
        "朏魄含光",
        "霜结的誓金枝"
       ],
-      "four": []
+      "four": [
+       "便携动力锯",
+       "测距规",
+       "祭礼剑",
+       "西风长枪",
+       "昭心"
+      ]
      }
     }
    ],
    "milestones": [],
-   "generated": "2026-11-15 07:35"
+   "generated": "2026-11-20 08:06"
   },
   {
    "id": "starrail",
@@ -7990,7 +8004,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-15 07:36"
+   "generated": "2026-11-20 08:07"
   },
   {
    "id": "zzz",
@@ -9525,7 +9539,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-15 07:36"
+   "generated": "2026-11-20 08:07"
   },
   {
    "id": "planet",
@@ -9603,7 +9617,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-11-15 07:36"
+   "generated": "2026-11-20 08:07"
   }
  ]
 };
