@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-11-20 08:07",
+ "generated": "2026-11-29 08:21",
  "games": [
   {
    "id": "genshin",
@@ -5087,7 +5087,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-20 08:06"
+   "generated": "2026-11-29 08:20"
   },
   {
    "id": "starrail",
@@ -8004,7 +8004,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-20 08:07"
+   "generated": "2026-11-29 08:20"
   },
   {
    "id": "zzz",
@@ -9515,14 +9515,14 @@ const GAMES_DATA = {
      "startTime": "",
      "character": [
       {
-       "name": "赛维里安",
+       "name": "答案在风中",
        "five": [
         "赛维里安"
        ],
        "four": []
       },
       {
-       "name": "诺姆",
+       "name": "天才不等式",
        "five": [
         "诺姆"
        ],
@@ -9531,15 +9531,14 @@ const GAMES_DATA = {
      ],
      "weapon": {
       "five": [
-       "禁罪囚笼",
-       "首席跟班"
+       "禁罪囚笼"
       ],
       "four": []
      }
     }
    ],
    "milestones": [],
-   "generated": "2026-11-20 08:07"
+   "generated": "2026-11-29 08:21"
   },
   {
    "id": "planet",
@@ -9617,7 +9616,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-11-20 08:07"
+   "generated": "2026-11-29 08:21"
   }
  ]
 };
