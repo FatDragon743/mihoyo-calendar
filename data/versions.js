@@ -418,7 +418,7 @@ const VERSION_DATA = [
  },
  {
   "version": "7.1",
-  "major": true,
+  "major": false,
   "start": "2026-09-23",
   "title": "往冥府的安魂歌",
   "characters": "薇斯纳、沃雅妮莎",
@@ -426,7 +426,7 @@ const VERSION_DATA = [
  },
  {
   "version": "7.2",
-  "major": true,
+  "major": false,
   "start": "2026-11-04",
   "title": "坏灭肇始之时",
   "characters": "米提亚、瓦列里",

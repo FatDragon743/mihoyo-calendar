@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-11-29 08:21",
+ "generated": "2026-11-30 09:31",
  "games": [
   {
    "id": "genshin",
@@ -462,7 +462,7 @@ const GAMES_DATA = {
     },
     {
      "version": "7.1",
-     "major": true,
+     "major": false,
      "start": "2026-09-23",
      "title": "往冥府的安魂歌",
      "characters": "薇斯纳、沃雅妮莎",
@@ -470,7 +470,7 @@ const GAMES_DATA = {
     },
     {
      "version": "7.2",
-     "major": true,
+     "major": false,
      "start": "2026-11-04",
      "title": "坏灭肇始之时",
      "characters": "米提亚、瓦列里",
@@ -5087,7 +5087,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-29 08:20"
+   "generated": "2026-11-30 09:31"
   },
   {
    "id": "starrail",
@@ -8004,7 +8004,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-29 08:20"
+   "generated": "2026-11-30 09:31"
   },
   {
    "id": "zzz",
@@ -9538,7 +9538,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-29 08:21"
+   "generated": "2026-11-30 09:31"
   },
   {
    "id": "planet",
@@ -9616,7 +9616,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-11-29 08:21"
+   "generated": "2026-11-30 09:31"
   }
  ]
 };
