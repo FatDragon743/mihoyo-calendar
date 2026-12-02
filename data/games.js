@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-11-30 09:31",
+ "generated": "2026-12-02 22:26",
  "games": [
   {
    "id": "genshin",
@@ -5087,7 +5087,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-30 09:31"
+   "generated": "2026-12-02 22:25"
   },
   {
    "id": "starrail",
@@ -8004,7 +8004,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-11-30 09:31"
+   "generated": "2026-12-02 22:26"
   },
   {
    "id": "zzz",
@@ -8213,6 +8213,15 @@ const GAMES_DATA = {
      "major": false,
      "start": "2026-10-21",
      "title": "重返天空的旅程",
+     "region": "",
+     "characters": "",
+     "fromBanner": true
+    },
+    {
+     "version": "3.4",
+     "major": false,
+     "start": "2026-12-02",
+     "title": "",
      "region": "",
      "characters": "",
      "fromBanner": true
@@ -9535,10 +9544,40 @@ const GAMES_DATA = {
       ],
       "four": []
      }
+    },
+    {
+     "phase": "3.4上半",
+     "version": "3.4",
+     "half": "上半",
+     "start": "2026-12-02",
+     "end": "2027-01-12",
+     "startTime": "11:00",
+     "character": [
+      {
+       "name": "燃夜为昼",
+       "five": [
+        "挽昼"
+       ],
+       "four": []
+      },
+      {
+       "name": "璨光清音",
+       "five": [
+        "知更鸟"
+       ],
+       "four": []
+      }
+     ],
+     "weapon": {
+      "five": [
+       "蜃炎梦火"
+      ],
+      "four": []
+     }
     }
    ],
    "milestones": [],
-   "generated": "2026-11-30 09:31"
+   "generated": "2026-12-02 22:26"
   },
   {
    "id": "planet",
@@ -9616,7 +9655,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-11-30 09:31"
+   "generated": "2026-12-02 22:26"
   }
  ]
 };
