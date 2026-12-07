@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-02 22:26",
+ "generated": "2026-12-07 09:29",
  "games": [
   {
    "id": "genshin",
@@ -475,6 +475,15 @@ const GAMES_DATA = {
      "title": "坏灭肇始之时",
      "characters": "米提亚、瓦列里",
      "region": "至冬-新基捷城、如翼之峰"
+    },
+    {
+     "version": "7.3",
+     "major": false,
+     "start": "2026-12-16",
+     "title": "",
+     "region": "",
+     "characters": "",
+     "fromBanner": true
     }
    ],
    "banners": [
@@ -5084,10 +5093,72 @@ const GAMES_DATA = {
        "昭心"
       ]
      }
+    },
+    {
+     "phase": "7.3上半",
+     "version": "7.3",
+     "half": "上半",
+     "start": "2026-12-16",
+     "end": "2027-01-04",
+     "startTime": "06:00",
+     "character": [
+      {
+       "name": "极夜初晓时",
+       "five": [
+        "安娜丝塔夏"
+       ],
+       "four": []
+      },
+      {
+       "name": "奉星行仪",
+       "five": [
+        "达妮卡"
+       ],
+       "four": []
+      }
+     ],
+     "weapon": {
+      "five": [
+       "银昼",
+       "春潮"
+      ],
+      "four": []
+     }
+    },
+    {
+     "phase": "7.3下半",
+     "version": "7.3",
+     "half": "下半",
+     "start": "2027-01-05",
+     "end": "2027-01-26",
+     "startTime": "18:00",
+     "character": [
+      {
+       "name": "炽天的默想曲",
+       "five": [
+        "尼可"
+       ],
+       "four": []
+      },
+      {
+       "name": "北风的凯旋歌",
+       "five": [
+        "法尔伽"
+       ],
+       "four": []
+      }
+     ],
+     "weapon": {
+      "five": [
+       "尘光七谕",
+       "狼的武功歌"
+      ],
+      "four": []
+     }
     }
    ],
    "milestones": [],
-   "generated": "2026-12-02 22:25"
+   "generated": "2026-12-07 09:29"
   },
   {
    "id": "starrail",
@@ -8004,7 +8075,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-02 22:26"
+   "generated": "2026-12-07 09:29"
   },
   {
    "id": "zzz",
@@ -9577,7 +9648,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-02 22:26"
+   "generated": "2026-12-07 09:29"
   },
   {
    "id": "planet",
@@ -9655,7 +9726,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-02 22:26"
+   "generated": "2026-12-07 09:29"
   }
  ]
 };

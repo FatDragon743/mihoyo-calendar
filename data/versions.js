@@ -431,5 +431,13 @@ const VERSION_DATA = [
   "title": "坏灭肇始之时",
   "characters": "米提亚、瓦列里",
   "region": "至冬-新基捷城、如翼之峰"
+ },
+ {
+  "version": "7.3",
+  "major": false,
+  "start": "2026-12-16",
+  "title": "",
+  "characters": "",
+  "region": ""
  }
 ];
