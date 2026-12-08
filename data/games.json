@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 09:29",
+ "generated": "2026-12-08 11:41",
  "games": [
   {
    "id": "genshin",
@@ -5157,7 +5157,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:40"
   },
   {
    "id": "starrail",
@@ -5471,7 +5471,7 @@
      "version": "4.8",
      "major": false,
      "start": "2026-12-23",
-     "title": "",
+     "title": "来自胶卷的旅客",
      "region": "",
      "characters": ""
     }
@@ -8074,7 +8074,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:40"
   },
   {
    "id": "zzz",
@@ -9647,7 +9647,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:41"
   },
   {
    "id": "planet",
@@ -9725,7 +9725,7 @@
     }
    ],
    "banners": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:41"
   }
  ]
 }

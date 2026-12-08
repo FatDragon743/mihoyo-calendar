@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-07 09:29",
+ "generated": "2026-12-08 11:41",
  "games": [
   {
    "id": "genshin",
@@ -5158,7 +5158,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:40"
   },
   {
    "id": "starrail",
@@ -5472,7 +5472,7 @@ const GAMES_DATA = {
      "version": "4.8",
      "major": false,
      "start": "2026-12-23",
-     "title": "",
+     "title": "来自胶卷的旅客",
      "region": "",
      "characters": ""
     }
@@ -8075,7 +8075,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:40"
   },
   {
    "id": "zzz",
@@ -9648,7 +9648,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:41"
   },
   {
    "id": "planet",
@@ -9726,7 +9726,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-07 09:29"
+   "generated": "2026-12-08 11:41"
   }
  ]
 };
