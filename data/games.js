@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-08 11:41",
+ "generated": "2026-12-10 13:16",
  "games": [
   {
    "id": "genshin",
@@ -41,6 +41,38 @@ const GAMES_DATA = {
     {
      "label": "B站原神官方空间",
      "url": "https://space.bilibili.com/401742377/dynamic"
+    }
+   ],
+   "officialEvents": [
+    {
+     "date": "2026-12-10",
+     "role": "安娜丝塔夏",
+     "kind": "PV",
+     "title": "安娜丝塔夏角色PV——「一夜安眠」"
+    },
+    {
+     "date": "2026-12-09",
+     "role": "达妮卡",
+     "kind": "PV",
+     "title": "达妮卡角色PV——「冰锋海」"
+    },
+    {
+     "date": "2026-12-07",
+     "role": "达妮卡",
+     "kind": "演示",
+     "title": "角色技能演示——「冬宫侍影」·达妮卡"
+    },
+    {
+     "date": "2026-12-06",
+     "role": "安娜丝塔夏",
+     "kind": "演示",
+     "title": "角色技能演示——「霜冕昭苏」·安娜丝塔夏"
+    },
+    {
+     "date": "2026-10-29",
+     "role": "米提亚",
+     "kind": "PV",
+     "title": "米提亚角色PV——「小小伎俩」"
     }
    ],
    "versions": [
@@ -480,7 +512,7 @@ const GAMES_DATA = {
      "version": "7.3",
      "major": false,
      "start": "2026-12-16",
-     "title": "",
+     "title": "她所眷爱的世界",
      "region": "",
      "characters": "",
      "fromBanner": true
@@ -5158,7 +5190,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-08 11:40"
+   "generated": "2026-12-10 13:16"
   },
   {
    "id": "starrail",

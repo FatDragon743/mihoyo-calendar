@@ -87,6 +87,17 @@ def first_seen(banners):
     return seen
 
 
+def half2_fallback(R, ver, ver_start, banners):
+    """下半日期：优先按规律推算；若该版本已有真实卡池结束更晚，则顺延一天"""
+    if R['HALF2_OFFSET'] is None:
+        return ''
+    fb = f(add(ver_start, R['HALF2_OFFSET']))
+    ends = [b['end'] for b in banners if b['version'] == ver and b.get('end')]
+    if ends and max(ends) >= fb:
+        fb = f(add(d(max(ends)), 1))
+    return fb
+
+
 # ---------------------------------------------------------------- 事件
 def build_events(g, timeline, R):
     banners = g.get('banners', [])
@@ -98,16 +109,6 @@ def build_events(g, timeline, R):
 
     by_phase = {b['phase']: b for b in banners}
     by_phase_list = list(banners)
-
-    def half2_fallback(ver, start):
-        """下半日期：优先按规律推算；若该版本已有真实卡池结束更晚，则顺延一天"""
-        if R['HALF2_OFFSET'] is None:
-            return ''
-        fb = f(add(start, R['HALF2_OFFSET']))
-        ends = [b['end'] for b in by_phase_list if b['version'] == ver and b.get('end')]
-        if ends and max(ends) >= fb:
-            fb = f(add(d(max(ends)), 1))
-        return fb
     evts = []   # (date, priority, title)
 
     if R['MILESTONE_ONLY']:
@@ -122,7 +123,7 @@ def build_events(g, timeline, R):
             evts.append((v['start'], 1, f'{ver} 版本更新{tt}'))
 
             for banner, fb, half in ((p1, v['start'], '上半'),
-                                     (p2, half2_fallback(ver, start), '下半')):
+                                     (p2, half2_fallback(R, ver, start, by_phase_list), '下半')):
                 if banner:
                     names = ' ＋ '.join('/'.join(c.get('five', [])) for c in banner.get('character', []))
                     evts.append((banner['start'], 2, f"{ver}{half}{R['PHASE_WORD']} · {names}"))
@@ -181,6 +182,18 @@ def build_events(g, timeline, R):
                 for i, n in enumerate(p2_five):
                     evts.append((f(add(p2_start, R['RERUN_FIRST'] + i)), 4, f'{ver}下半 角色介绍 · {n}'))
 
+    # 官网已发布的确切角色PV / 技能演示 → 覆盖按惯例推算的同角色事件。
+    # 官方发布顺序可能与卡池角色顺序相反（如 7.3 达妮卡 12-09、女皇 12-10），
+    # 以官网标题+日期为准，避免推算差一天或角色对不上。
+    for o in (g.get('officialEvents') or []):
+        role, kind = o.get('role'), o.get('kind')
+        tag = ('角色PV · ' + role) if kind == 'PV' else \
+              ('角色演示 · ' + role) if kind == '演示' else ''
+        if not tag:
+            continue
+        evts = [e for e in evts if tag not in e[2]]
+        evts.append((o['date'], 5, o['title']))
+
     seen, out = set(), []
     for e in sorted(evts, key=lambda x: (x[0], x[1])):
         key = (e[0], e[2])
@@ -238,6 +251,32 @@ def game_section(g, days, today):
         five = '、'.join('/'.join(c.get('five', [])) for c in cur_banner.get('character', []))
         left = (d(cur_banner['end']) - today).days
         lines.append(f'　当前UP：{cur_banner["phase"]} {five}（剩 {left} 天）')
+
+    # 下一期UP预告：数据里已官宣的下一期卡池（角色名），或按规律推算的开启日
+    if not R['MILESTONE_ONLY']:
+        nxt = next((b for b in sorted(g.get('banners', []), key=lambda x: x['start'])
+                    if d(b['start']) > today), None)
+        nxt_start, nxt_label, nxt_names = '', '', ''
+        if nxt:
+            nxt_start = nxt['start']
+            nxt_label = nxt['phase']
+            nxt_names = '、'.join('/'.join(c.get('five', [])) for c in nxt.get('character', []))
+        elif cur_ver:
+            idx = timeline.index(cur_ver)
+            if cur_banner and cur_banner.get('half') == '上':
+                fb = half2_fallback(R, cur_ver['version'], d(cur_ver['start']), g.get('banners', []))
+                if fb:
+                    nxt_start, nxt_label = fb, f'{cur_ver["version"]}下半'
+            elif idx + 1 < len(timeline):
+                nv = timeline[idx + 1]
+                nxt_start, nxt_label = nv['start'], f'{nv["version"]}上半'
+        if nxt_start and d(nxt_start) > today:
+            left = (d(nxt_start) - today).days
+            tag = f'约 {left} 天后开启' if left else '即将开启'
+            if nxt_names:
+                lines.append(f'　下一期UP：{nxt_label} {nxt_names}（{tag}）')
+            else:
+                lines.append(f'　下一期UP：{nxt_label}（待官宣，{tag}）')
     return lines
 
 

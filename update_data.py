@@ -316,6 +316,38 @@ def genshin_banners():
     return finalize_banners(phases)
 
 
+def genshin_official_events(pages: int = 2):
+    """官网新闻里的角色PV / 角色技能演示 → 真实事件，用于覆盖按惯例推算的日期。
+
+    daily_digest 原本按「上半开池 U-7/U-6」并按卡池角色顺序排 PV，
+    官方实际发布顺序可能与卡池顺序相反（如 7.3：达妮卡 12-09、女皇 12-10），
+    用官网已发布的确切标题+日期覆盖推算，避免差一天 / 角色对不上。
+    """
+    try:
+        items = official_list('genshin', 'news', pages=pages)
+    except Exception as e:
+        print(f'  · 官方新闻接口不可用（{type(e).__name__}），角色PV 用推算')
+        return []
+    out = []
+    for it in items:
+        title = re.sub(r'^《原神》', '', (it.get('sTitle') or '').strip())
+        day = (it.get('dtStartTime') or '')[:10]
+        if not re.match(r'^\d{4}-\d{2}-\d{2}$', day):
+            continue
+        # 角色PV：安娜丝塔夏角色PV——「一夜安眠」
+        m = re.search(r'(?:《原神》)?([^《》：]+?)角色PV', title)
+        if m:
+            out.append({'date': day, 'role': m.group(1).strip(),
+                        'kind': 'PV', 'title': title})
+            continue
+        # 角色技能演示：角色技能演示——「冬宫侍影」·达妮卡
+        m = re.search(r'角色技能演示.*?·\s*(\S+?)\s*$', title)
+        if m:
+            out.append({'date': day, 'role': m.group(1).strip(),
+                        'kind': '演示', 'title': title})
+    return out
+
+
 # ---------------------------------------------------------------- 星铁
 def sr_versions():
     text = wt('sr', '版本新增内容')
@@ -537,7 +569,8 @@ def zzz_banners(versions: list):
 TITLE_PATCH = {
     'zzz': {'3.3': '重返天空的旅程'},
     'starrail': {},
-    'genshin': {},
+    # Wiki「版本历史」表尚未补录时，用官方版本更新说明/前瞻的标题补位
+    'genshin': {'7.3': '她所眷爱的世界'},
 }
 
 
@@ -577,6 +610,7 @@ def collect(gid: str):
     meta = dict(GAMES[gid])
     if gid == 'genshin':
         versions, banners = genshin_versions(), genshin_banners()
+        meta['officialEvents'] = genshin_official_events()
     elif gid == 'starrail':
         versions, banners = sr_versions(), sr_banners()
     elif gid == 'zzz':

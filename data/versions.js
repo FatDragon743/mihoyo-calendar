@@ -436,7 +436,7 @@ const VERSION_DATA = [
   "version": "7.3",
   "major": false,
   "start": "2026-12-16",
-  "title": "",
+  "title": "她所眷爱的世界",
   "characters": "",
   "region": ""
  }
