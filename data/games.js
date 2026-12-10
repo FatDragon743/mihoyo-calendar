@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-10 13:16",
+ "generated": "2026-12-10 15:08",
  "games": [
   {
    "id": "genshin",
@@ -513,9 +513,8 @@ const GAMES_DATA = {
      "major": false,
      "start": "2026-12-16",
      "title": "她所眷爱的世界",
-     "region": "",
-     "characters": "",
-     "fromBanner": true
+     "characters": "安娜丝塔夏、达妮卡",
+     "region": ""
     }
    ],
    "banners": [
@@ -5190,7 +5189,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-10 13:16"
+   "generated": "2026-12-10 15:08"
   },
   {
    "id": "starrail",
@@ -8107,7 +8106,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-08 11:40"
+   "generated": "2026-12-10 15:08"
   },
   {
    "id": "zzz",
@@ -9680,7 +9679,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-08 11:41"
+   "generated": "2026-12-10 15:08"
   },
   {
    "id": "planet",
@@ -9758,7 +9757,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-08 11:41"
+   "generated": "2026-12-10 15:08"
   }
  ]
 };

@@ -437,7 +437,7 @@ const VERSION_DATA = [
   "major": false,
   "start": "2026-12-16",
   "title": "她所眷爱的世界",
-  "characters": "",
+  "characters": "安娜丝塔夏、达妮卡",
   "region": ""
  }
 ];

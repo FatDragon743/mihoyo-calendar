@@ -509,9 +509,8 @@
    "major": false,
    "start": "2026-12-16",
    "title": "她所眷爱的世界",
-   "region": "",
-   "characters": "",
-   "fromBanner": true
+   "characters": "安娜丝塔夏、达妮卡",
+   "region": ""
   }
  ],
  "banners": [
@@ -5186,5 +5185,5 @@
   }
  ],
  "milestones": [],
- "generated": "2026-12-10 13:16"
+ "generated": "2026-12-10 15:08"
 }
