@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-10 15:08",
+ "generated": "2026-12-11 16:07",
  "games": [
   {
    "id": "genshin",
@@ -5189,7 +5189,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-10 15:08"
+   "generated": "2026-12-11 16:06"
   },
   {
    "id": "starrail",
@@ -5504,6 +5504,14 @@ const GAMES_DATA = {
      "major": false,
      "start": "2026-12-23",
      "title": "来自胶卷的旅客",
+     "region": "千星城/异容所",
+     "characters": ""
+    },
+    {
+     "version": "5.0",
+     "major": true,
+     "start": "2027-02-01",
+     "title": "",
      "region": "",
      "characters": ""
     }
@@ -8103,10 +8111,94 @@ const GAMES_DATA = {
        "黑夜如影随行"
       ]
      }
+    },
+    {
+     "phase": "4.8上半",
+     "version": "4.8",
+     "half": "上半",
+     "start": "2026-12-23",
+     "end": "2027-01-12",
+     "startTime": "10:00",
+     "character": [
+      {
+       "name": "芳华绝耀",
+       "five": [
+        "耀嘉音"
+       ],
+       "four": [
+        "娜塔莎",
+        "佩拉",
+        "寒鸦"
+       ]
+      },
+      {
+       "name": "深海勿扰",
+       "five": [
+        "艾莲"
+       ],
+       "four": [
+        "娜塔莎",
+        "佩拉",
+        "寒鸦"
+       ]
+      },
+      {
+       "name": "晴音和鸣",
+       "five": [
+        "知更鸟•晴歌"
+       ],
+       "four": [
+        "娜塔莎",
+        "佩拉",
+        "寒鸦"
+       ]
+      }
+     ],
+     "weapon": {
+      "five": [
+       "闪亮如她"
+      ],
+      "four": [
+       "别让世界静下来",
+       "决心如汗珠般闪耀",
+       "两个人的演唱会"
+      ]
+     }
+    },
+    {
+     "phase": "4.8下半",
+     "version": "4.8",
+     "half": "下半",
+     "start": "2027-01-13",
+     "end": "2027-02-01",
+     "startTime": "12:00",
+     "character": [
+      {
+       "name": "激浪跃金",
+       "five": [
+        "砂金•戏浪"
+       ],
+       "four": [
+        "娜塔莎",
+        "佩拉",
+        "寒鸦"
+       ]
+      }
+     ],
+     "weapon": {
+      "five": [
+       "向浪花掷下盛夏"
+      ],
+      "four": [
+       "别让世界静下来",
+       "决心如汗珠般闪耀",
+       "两个人的演唱会"
+      ]
+     }
     }
    ],
    "milestones": [],
-   "generated": "2026-12-10 15:08"
+   "generated": "2026-12-11 16:07"
   },
   {
    "id": "zzz",
@@ -9679,7 +9771,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-10 15:08"
+   "generated": "2026-12-11 16:07"
   },
   {
    "id": "planet",
@@ -9757,7 +9849,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-10 15:08"
+   "generated": "2026-12-11 16:07"
   }
  ]
 };
