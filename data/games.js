@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-11 16:07",
+ "generated": "2026-12-14 15:18",
  "games": [
   {
    "id": "genshin",
@@ -67,12 +67,6 @@ const GAMES_DATA = {
      "role": "安娜丝塔夏",
      "kind": "演示",
      "title": "角色技能演示——「霜冕昭苏」·安娜丝塔夏"
-    },
-    {
-     "date": "2026-10-29",
-     "role": "米提亚",
-     "kind": "PV",
-     "title": "米提亚角色PV——「小小伎俩」"
     }
    ],
    "versions": [
@@ -160,7 +154,7 @@ const GAMES_DATA = {
      "version": "2.3",
      "major": false,
      "start": "2021-11-24",
-     "title": "《原神》「皑尘与雪影",
+     "title": "皑尘与雪影",
      "characters": "荒泷一斗、五郎",
      "region": ""
     },
@@ -5189,7 +5183,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-11 16:06"
+   "generated": "2026-12-14 15:18"
   },
   {
    "id": "starrail",
@@ -8198,7 +8192,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-11 16:07"
+   "generated": "2026-12-14 15:18"
   },
   {
    "id": "zzz",
@@ -9771,7 +9765,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-11 16:07"
+   "generated": "2026-12-14 15:18"
   },
   {
    "id": "planet",
@@ -9849,7 +9843,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-11 16:07"
+   "generated": "2026-12-14 15:18"
   }
  ]
 };
