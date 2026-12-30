@@ -1,6 +1,6 @@
 // 由 update_data.py 生成，来源：各游戏 bilibili Wiki + 官方公告
 const GAMES_DATA = {
- "generated": "2026-12-15 20:02",
+ "generated": "2026-12-30 07:39",
  "games": [
   {
    "id": "genshin",
@@ -5197,7 +5197,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-15 20:02"
+   "generated": "2026-12-30 07:39"
   },
   {
    "id": "starrail",
@@ -8139,7 +8139,7 @@ const GAMES_DATA = {
     }
    ],
    "milestones": [],
-   "generated": "2026-12-15 20:02"
+   "generated": "2026-12-30 07:39"
   },
   {
    "id": "zzz",
@@ -9685,7 +9685,7 @@ const GAMES_DATA = {
      "version": "3.4",
      "half": "上半",
      "start": "2026-12-02",
-     "end": "2027-01-12",
+     "end": "2026-12-31",
      "startTime": "11:00",
      "character": [
       {
@@ -9709,10 +9709,40 @@ const GAMES_DATA = {
       ],
       "four": []
      }
+    },
+    {
+     "phase": "3.4下半",
+     "version": "3.4",
+     "half": "下半",
+     "start": "2027-01-01",
+     "end": "2027-01-21",
+     "startTime": "",
+     "character": [
+      {
+       "name": "卡芙卡",
+       "five": [
+        "卡芙卡"
+       ],
+       "four": []
+      },
+      {
+       "name": "蛛蜕遗歌",
+       "five": [
+        "蛛蜕遗歌"
+       ],
+       "four": []
+      }
+     ],
+     "weapon": {
+      "five": [
+       "蛛蜕遗歌"
+      ],
+      "four": []
+     }
     }
    ],
    "milestones": [],
-   "generated": "2026-12-15 20:02"
+   "generated": "2026-12-30 07:39"
   },
   {
    "id": "planet",
@@ -9790,7 +9820,7 @@ const GAMES_DATA = {
     }
    ],
    "banners": [],
-   "generated": "2026-12-15 20:02"
+   "generated": "2026-12-30 07:39"
   }
  ]
 };
