@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 07:39",
+ "generated": "2027-01-01 07:53",
  "games": [
   {
    "id": "genshin",
@@ -5196,7 +5196,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-30 07:39"
+   "generated": "2027-01-01 07:53"
   },
   {
    "id": "starrail",
@@ -8138,7 +8138,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-30 07:39"
+   "generated": "2027-01-01 07:53"
   },
   {
    "id": "zzz",
@@ -9718,16 +9718,16 @@
      "startTime": "",
      "character": [
       {
-       "name": "卡芙卡",
+       "name": "向终幕的夜曲",
        "five": [
         "卡芙卡"
        ],
        "four": []
       },
       {
-       "name": "蛛蜕遗歌",
+       "name": "馥草芳誓",
        "five": [
-        "蛛蜕遗歌"
+        "爱丽丝"
        ],
        "four": []
       }
@@ -9741,7 +9741,7 @@
     }
    ],
    "milestones": [],
-   "generated": "2026-12-30 07:39"
+   "generated": "2027-01-01 07:53"
   },
   {
    "id": "planet",
@@ -9819,7 +9819,7 @@
     }
    ],
    "banners": [],
-   "generated": "2026-12-30 07:39"
+   "generated": "2027-01-01 07:53"
   }
  ]
 }
